@@ -1,0 +1,22 @@
+soc_6,BLS Title,Median Wage,Job Growth %,Annual Openings,BLS AI Category,Typical Education
+15-1211,Computer systems analysts,105850.0,42.9,32.9,Very high,Bachelor's degree
+15-1212,Information security analysts,129180.0,40.6,14.1,Very high,Bachelor's degree
+15-1221,Computer and information research scientists,140300.0,8.4,2.9,Very high,Master's degree
+15-1231,Computer network support specialists,76220.0,1.9,9.0,Very high,Associate's degree
+15-1232,Computer user support specialists,61860.0,-26.2,39.7,Very high,"Some college, no degree"
+15-1241,Computer network architects,134050.0,14.1,9.6,Very high,Bachelor's degree
+15-1242,Database administrators,104620.0,-0.1,3.3,Very high,Bachelor's degree
+15-1243,Database architects,139500.0,6.5,3.9,Very high,Bachelor's degree
+15-1244,Network and computer systems administrators,99130.0,-13.2,13.4,Very high,Bachelor's degree
+15-1251,Computer programmers,100390.0,-8.1,4.4,Very high,Bachelor's degree
+15-1252,Software developers,135980.0,174.7,95.3,Very high,Bachelor's degree
+15-1253,Software quality assurance analysts and testers,104300.0,10.6,10.7,Very high,Bachelor's degree
+15-1254,Web developers,92650.0,3.3,5.3,Very high,Bachelor's degree
+15-1255,Web and digital interface designers,104000.0,8.0,8.3,Very high,Bachelor's degree
+15-1299,"Computer occupations, all other",116580.0,24.2,27.0,Very high,Bachelor's degree
+15-2011,Actuaries,130000.0,2.9,1.5,Very high,Bachelor's degree
+15-2021,Mathematicians,126710.0,0.0,0.1,Very high,Master's degree
+15-2031,Operations research analysts,88940.0,13.5,7.5,Very high,Bachelor's degree
+15-2041,Statisticians,105650.0,3.4,1.9,Very high,Master's degree
+15-2051,Data scientists,120230.0,95.4,24.8,Very high,Bachelor's degree
+15-2099,"Mathematical science occupations, all other",81490.0,0.3,0.2,Very high,Bachelor's degree

@@ -1,0 +1,721 @@
+O*NET-SOC Code,Title,Element ID,Element Name,Scale ID,Scale Name,Data Value,Recommend Suppress,Not Relevant,Date,Domain Source
+15-1211.00,Computer Systems Analysts,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.a,Reading Comprehension,LV,Level,4.5,N,N,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.b,Active Listening,IM,Importance,3.75,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.c,Writing,IM,Importance,3.38,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.c,Writing,LV,Level,4.0,N,N,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.d,Speaking,IM,Importance,4.0,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.d,Speaking,LV,Level,4.0,N,N,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.e,Mathematics,IM,Importance,3.0,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.e,Mathematics,LV,Level,3.38,N,N,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.f,Science,IM,Importance,2.25,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.1.f,Science,LV,Level,1.88,N,N,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.2.a,Critical Thinking,IM,Importance,3.75,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.2.a,Critical Thinking,LV,Level,4.0,N,N,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.2.b,Active Learning,IM,Importance,3.62,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.2.b,Active Learning,LV,Level,4.0,N,N,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.2.c,Learning Strategies,IM,Importance,3.12,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.2.d,Monitoring,IM,Importance,3.38,N,Not reported,08/2023,Analyst
+15-1211.00,Computer Systems Analysts,2.A.2.d,Monitoring,LV,Level,4.0,N,N,08/2023,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.a,Reading Comprehension,IM,Importance,4.38,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.a,Reading Comprehension,LV,Level,4.88,N,N,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.b,Active Listening,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.b,Active Listening,LV,Level,4.12,N,N,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.c,Writing,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.c,Writing,LV,Level,4.0,N,N,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.d,Speaking,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.d,Speaking,LV,Level,4.0,N,N,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.e,Mathematics,IM,Importance,3.0,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.e,Mathematics,LV,Level,3.0,N,N,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.f,Science,IM,Importance,2.12,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.1.f,Science,LV,Level,2.0,N,N,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.2.a,Critical Thinking,LV,Level,4.12,N,N,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.2.b,Active Learning,IM,Importance,3.75,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.2.b,Active Learning,LV,Level,4.75,N,N,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.2.c,Learning Strategies,IM,Importance,3.75,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.2.c,Learning Strategies,LV,Level,4.0,N,N,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.2.d,Monitoring,IM,Importance,3.62,N,Not reported,08/2024,Analyst
+15-1211.01,Health Informatics Specialists,2.A.2.d,Monitoring,LV,Level,4.0,N,N,08/2024,Analyst
+15-1212.00,Information Security Analysts,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.a,Reading Comprehension,LV,Level,4.12,N,N,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.b,Active Listening,IM,Importance,3.75,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.b,Active Listening,LV,Level,3.88,N,N,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.c,Writing,IM,Importance,3.5,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.c,Writing,LV,Level,3.75,N,N,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.d,Speaking,IM,Importance,3.62,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.d,Speaking,LV,Level,3.75,N,N,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.e,Mathematics,IM,Importance,2.25,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.e,Mathematics,LV,Level,2.38,N,N,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.f,Science,IM,Importance,1.88,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.1.f,Science,LV,Level,1.62,N,N,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.2.a,Critical Thinking,IM,Importance,3.88,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.2.a,Critical Thinking,LV,Level,4.12,N,N,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.2.b,Active Learning,IM,Importance,3.25,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.2.b,Active Learning,LV,Level,3.88,N,N,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.2.c,Learning Strategies,IM,Importance,2.88,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.2.c,Learning Strategies,LV,Level,3.12,N,N,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.2.d,Monitoring,IM,Importance,3.38,N,Not reported,08/2018,Analyst
+15-1212.00,Information Security Analysts,2.A.2.d,Monitoring,LV,Level,3.88,N,N,08/2018,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.a,Reading Comprehension,IM,Importance,3.75,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.a,Reading Comprehension,LV,Level,4.5,N,N,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.b,Active Listening,IM,Importance,3.75,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.b,Active Listening,LV,Level,4.12,N,N,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.c,Writing,IM,Importance,3.38,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.c,Writing,LV,Level,4.12,N,N,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.d,Speaking,IM,Importance,3.5,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.d,Speaking,LV,Level,4.12,N,N,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.e,Mathematics,IM,Importance,3.38,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.e,Mathematics,LV,Level,4.38,N,N,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.f,Science,IM,Importance,3.12,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.1.f,Science,LV,Level,3.38,N,N,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.2.a,Critical Thinking,LV,Level,4.25,N,N,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.2.b,Active Learning,IM,Importance,3.5,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.2.b,Active Learning,LV,Level,4.88,N,N,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.2.c,Learning Strategies,LV,Level,3.5,N,N,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.2.d,Monitoring,IM,Importance,3.12,N,Not reported,08/2019,Analyst
+15-1221.00,Computer and Information Research Scientists,2.A.2.d,Monitoring,LV,Level,4.0,N,N,08/2019,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.a,Reading Comprehension,IM,Importance,3.38,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.a,Reading Comprehension,LV,Level,3.88,N,N,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.b,Active Listening,IM,Importance,3.5,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.b,Active Listening,LV,Level,3.62,N,N,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.c,Writing,IM,Importance,3.0,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.c,Writing,LV,Level,3.5,N,N,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.d,Speaking,IM,Importance,3.25,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.d,Speaking,LV,Level,3.5,N,N,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.e,Mathematics,IM,Importance,2.12,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.e,Mathematics,LV,Level,2.62,N,N,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.f,Science,IM,Importance,1.88,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.1.f,Science,LV,Level,1.5,N,N,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.2.a,Critical Thinking,IM,Importance,3.75,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.2.a,Critical Thinking,LV,Level,3.75,N,N,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.2.b,Active Learning,IM,Importance,3.25,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.2.b,Active Learning,LV,Level,3.38,N,N,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.2.c,Learning Strategies,IM,Importance,2.62,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.2.c,Learning Strategies,LV,Level,3.25,N,N,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.2.d,Monitoring,IM,Importance,3.25,N,Not reported,07/2014,Analyst
+15-1231.00,Computer Network Support Specialists,2.A.2.d,Monitoring,LV,Level,3.62,N,N,07/2014,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.a,Reading Comprehension,LV,Level,4.0,N,N,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.b,Active Listening,IM,Importance,4.0,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.c,Writing,IM,Importance,3.5,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.c,Writing,LV,Level,3.12,N,N,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.d,Speaking,IM,Importance,4.0,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.d,Speaking,LV,Level,4.0,N,N,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.e,Mathematics,IM,Importance,2.25,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.e,Mathematics,LV,Level,2.0,N,N,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.f,Science,IM,Importance,1.75,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.1.f,Science,LV,Level,1.25,N,N,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.2.a,Critical Thinking,IM,Importance,3.75,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.2.a,Critical Thinking,LV,Level,3.88,N,N,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.2.b,Active Learning,IM,Importance,3.12,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.2.b,Active Learning,LV,Level,3.25,N,N,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.2.c,Learning Strategies,IM,Importance,3.12,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.2.c,Learning Strategies,LV,Level,3.12,N,N,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.2.d,Monitoring,IM,Importance,3.12,N,Not reported,08/2023,Analyst
+15-1232.00,Computer User Support Specialists,2.A.2.d,Monitoring,LV,Level,3.0,N,N,08/2023,Analyst
+15-1241.00,Computer Network Architects,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.a,Reading Comprehension,LV,Level,4.12,N,N,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.b,Active Listening,IM,Importance,3.75,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.b,Active Listening,LV,Level,3.88,N,N,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.c,Writing,IM,Importance,3.62,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.c,Writing,LV,Level,3.75,N,N,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.d,Speaking,IM,Importance,3.5,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.d,Speaking,LV,Level,3.88,N,N,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.e,Mathematics,IM,Importance,3.0,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.e,Mathematics,LV,Level,3.5,N,N,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.f,Science,IM,Importance,2.12,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.1.f,Science,LV,Level,1.88,N,N,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.2.a,Critical Thinking,IM,Importance,4.12,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.2.a,Critical Thinking,LV,Level,4.12,N,N,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.2.b,Active Learning,IM,Importance,3.25,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.2.b,Active Learning,LV,Level,3.88,N,N,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.2.c,Learning Strategies,LV,Level,3.12,N,N,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.2.d,Monitoring,IM,Importance,3.12,N,Not reported,08/2024,Analyst
+15-1241.00,Computer Network Architects,2.A.2.d,Monitoring,LV,Level,3.38,N,N,08/2024,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.a,Reading Comprehension,LV,Level,4.0,N,N,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.b,Active Listening,IM,Importance,3.62,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.b,Active Listening,LV,Level,3.88,N,N,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.c,Writing,IM,Importance,3.38,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.c,Writing,LV,Level,3.75,N,N,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.d,Speaking,IM,Importance,3.25,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.d,Speaking,LV,Level,3.88,N,N,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.e,Mathematics,IM,Importance,2.88,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.e,Mathematics,LV,Level,3.0,N,N,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.f,Science,IM,Importance,1.62,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.1.f,Science,LV,Level,1.12,N,N,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.2.a,Critical Thinking,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.2.a,Critical Thinking,LV,Level,3.88,N,N,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.2.b,Active Learning,IM,Importance,3.25,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.2.b,Active Learning,LV,Level,3.88,N,N,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.2.c,Learning Strategies,LV,Level,2.88,N,N,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.2.d,Monitoring,IM,Importance,3.25,N,Not reported,08/2026,Analyst
+15-1241.01,Telecommunications Engineering Specialists,2.A.2.d,Monitoring,LV,Level,3.5,N,N,08/2026,Analyst
+15-1242.00,Database Administrators,2.A.1.a,Reading Comprehension,IM,Importance,3.75,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.a,Reading Comprehension,LV,Level,4.25,N,N,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.b,Active Listening,IM,Importance,3.75,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.b,Active Listening,LV,Level,3.88,N,N,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.c,Writing,IM,Importance,3.25,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.c,Writing,LV,Level,3.88,N,N,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.d,Speaking,IM,Importance,3.38,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.d,Speaking,LV,Level,3.88,N,N,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.e,Mathematics,IM,Importance,3.0,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.e,Mathematics,LV,Level,3.5,N,N,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.f,Science,IM,Importance,2.0,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.1.f,Science,LV,Level,1.75,N,N,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.2.a,Critical Thinking,IM,Importance,3.88,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.2.a,Critical Thinking,LV,Level,4.0,N,N,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.2.b,Active Learning,IM,Importance,3.5,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.2.b,Active Learning,LV,Level,4.12,N,N,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.2.c,Learning Strategies,LV,Level,3.25,N,N,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.2.d,Monitoring,IM,Importance,3.25,N,Not reported,08/2023,Analyst
+15-1242.00,Database Administrators,2.A.2.d,Monitoring,LV,Level,3.88,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.a,Reading Comprehension,LV,Level,4.12,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.b,Active Listening,IM,Importance,3.5,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.b,Active Listening,LV,Level,3.75,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.c,Writing,IM,Importance,3.12,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.c,Writing,LV,Level,3.88,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.d,Speaking,IM,Importance,3.5,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.d,Speaking,LV,Level,3.88,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.e,Mathematics,IM,Importance,3.0,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.e,Mathematics,LV,Level,3.12,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.f,Science,IM,Importance,1.88,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.1.f,Science,LV,Level,1.75,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.2.a,Critical Thinking,IM,Importance,3.88,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.2.a,Critical Thinking,LV,Level,3.88,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.2.b,Active Learning,IM,Importance,3.25,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.2.b,Active Learning,LV,Level,3.62,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.2.c,Learning Strategies,IM,Importance,2.88,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2023,Analyst
+15-1243.00,Database Architects,2.A.2.d,Monitoring,IM,Importance,3.12,N,Not reported,08/2023,Analyst
+15-1243.00,Database Architects,2.A.2.d,Monitoring,LV,Level,3.62,N,N,08/2023,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.a,Reading Comprehension,LV,Level,4.0,N,N,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.b,Active Listening,IM,Importance,3.5,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.b,Active Listening,LV,Level,3.62,N,N,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.c,Writing,IM,Importance,3.25,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.c,Writing,LV,Level,3.38,N,N,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.d,Speaking,IM,Importance,3.38,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.d,Speaking,LV,Level,3.62,N,N,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.e,Mathematics,IM,Importance,3.0,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.e,Mathematics,LV,Level,3.25,N,N,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.f,Science,IM,Importance,1.88,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.1.f,Science,LV,Level,1.25,Y,N,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.2.a,Critical Thinking,IM,Importance,3.88,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.2.a,Critical Thinking,LV,Level,3.88,N,N,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.2.b,Active Learning,IM,Importance,3.0,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.2.b,Active Learning,LV,Level,3.25,N,N,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.2.c,Learning Strategies,IM,Importance,2.62,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.2.c,Learning Strategies,LV,Level,2.75,N,N,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.2.d,Monitoring,IM,Importance,2.88,N,Not reported,08/2018,Analyst
+15-1243.01,Data Warehousing Specialists,2.A.2.d,Monitoring,LV,Level,3.12,N,N,08/2018,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.a,Reading Comprehension,LV,Level,4.0,N,N,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.b,Active Listening,IM,Importance,4.0,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.c,Writing,IM,Importance,3.0,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.c,Writing,LV,Level,3.5,N,N,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.d,Speaking,IM,Importance,3.25,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.d,Speaking,LV,Level,3.62,N,N,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.e,Mathematics,IM,Importance,2.75,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.e,Mathematics,LV,Level,2.75,N,N,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.f,Science,IM,Importance,2.12,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.1.f,Science,LV,Level,2.0,N,N,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.2.a,Critical Thinking,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.2.a,Critical Thinking,LV,Level,4.0,N,N,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.2.b,Active Learning,IM,Importance,3.12,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.2.b,Active Learning,LV,Level,3.88,N,N,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.2.c,Learning Strategies,LV,Level,3.5,N,N,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.2.d,Monitoring,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-1244.00,Network and Computer Systems Administrators,2.A.2.d,Monitoring,LV,Level,4.0,N,N,08/2026,Analyst
+15-1251.00,Computer Programmers,2.A.1.a,Reading Comprehension,IM,Importance,3.38,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.a,Reading Comprehension,LV,Level,3.5,N,N,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.b,Active Listening,IM,Importance,3.75,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.c,Writing,IM,Importance,3.25,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.c,Writing,LV,Level,3.25,N,N,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.d,Speaking,IM,Importance,3.12,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.d,Speaking,LV,Level,3.38,N,N,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.e,Mathematics,IM,Importance,3.12,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.e,Mathematics,LV,Level,3.12,N,N,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.f,Science,IM,Importance,2.75,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.1.f,Science,LV,Level,2.75,N,N,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.2.a,Critical Thinking,IM,Importance,3.75,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.2.a,Critical Thinking,LV,Level,3.88,N,N,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.2.b,Active Learning,IM,Importance,3.12,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.2.b,Active Learning,LV,Level,3.25,N,N,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.2.c,Learning Strategies,IM,Importance,2.38,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.2.c,Learning Strategies,LV,Level,2.62,N,N,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.2.d,Monitoring,IM,Importance,3.0,N,Not reported,08/2018,Analyst
+15-1251.00,Computer Programmers,2.A.2.d,Monitoring,LV,Level,3.12,N,N,08/2018,Analyst
+15-1252.00,Software Developers,2.A.1.a,Reading Comprehension,IM,Importance,3.5,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.a,Reading Comprehension,LV,Level,4.25,N,N,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.b,Active Listening,IM,Importance,3.38,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.b,Active Listening,LV,Level,3.88,N,N,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.c,Writing,IM,Importance,3.25,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.c,Writing,LV,Level,3.62,N,N,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.d,Speaking,IM,Importance,3.12,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.d,Speaking,LV,Level,3.62,N,N,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.e,Mathematics,IM,Importance,2.75,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.e,Mathematics,LV,Level,3.25,N,N,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.f,Science,IM,Importance,2.12,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.1.f,Science,LV,Level,1.88,Y,N,08/2025,Analyst
+15-1252.00,Software Developers,2.A.2.a,Critical Thinking,IM,Importance,3.88,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.2.a,Critical Thinking,LV,Level,4.12,N,N,08/2025,Analyst
+15-1252.00,Software Developers,2.A.2.b,Active Learning,IM,Importance,3.5,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.2.b,Active Learning,LV,Level,3.62,N,N,08/2025,Analyst
+15-1252.00,Software Developers,2.A.2.c,Learning Strategies,IM,Importance,2.62,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.2.c,Learning Strategies,LV,Level,3.12,N,N,08/2025,Analyst
+15-1252.00,Software Developers,2.A.2.d,Monitoring,IM,Importance,3.0,N,Not reported,08/2025,Analyst
+15-1252.00,Software Developers,2.A.2.d,Monitoring,LV,Level,3.5,N,N,08/2025,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.a,Reading Comprehension,LV,Level,4.12,N,N,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.b,Active Listening,IM,Importance,3.88,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.c,Writing,IM,Importance,3.75,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.c,Writing,LV,Level,3.88,N,N,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.d,Speaking,IM,Importance,3.88,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.d,Speaking,LV,Level,4.0,N,N,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.e,Mathematics,IM,Importance,2.75,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.e,Mathematics,LV,Level,2.75,N,N,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.f,Science,IM,Importance,2.75,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.1.f,Science,LV,Level,3.12,N,N,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.2.a,Critical Thinking,IM,Importance,3.88,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.2.a,Critical Thinking,LV,Level,3.88,N,N,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.2.b,Active Learning,IM,Importance,3.12,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.2.b,Active Learning,LV,Level,3.12,N,N,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.2.c,Learning Strategies,IM,Importance,2.88,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.2.d,Monitoring,IM,Importance,3.62,N,Not reported,08/2022,Analyst
+15-1253.00,Software Quality Assurance Analysts and Testers,2.A.2.d,Monitoring,LV,Level,3.75,N,N,08/2022,Analyst
+15-1254.00,Web Developers,2.A.1.a,Reading Comprehension,IM,Importance,3.62,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.a,Reading Comprehension,LV,Level,4.0,N,N,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.b,Active Listening,IM,Importance,3.5,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.b,Active Listening,LV,Level,3.5,N,N,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.c,Writing,IM,Importance,3.12,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.c,Writing,LV,Level,3.5,N,N,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.d,Speaking,IM,Importance,3.25,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.d,Speaking,LV,Level,3.25,N,N,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.e,Mathematics,IM,Importance,2.75,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.e,Mathematics,LV,Level,2.88,N,N,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.f,Science,IM,Importance,2.0,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.1.f,Science,LV,Level,2.25,N,N,07/2017,Analyst
+15-1254.00,Web Developers,2.A.2.a,Critical Thinking,IM,Importance,3.75,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.2.a,Critical Thinking,LV,Level,3.88,N,N,07/2017,Analyst
+15-1254.00,Web Developers,2.A.2.b,Active Learning,IM,Importance,3.5,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.2.b,Active Learning,LV,Level,3.62,N,N,07/2017,Analyst
+15-1254.00,Web Developers,2.A.2.c,Learning Strategies,IM,Importance,2.88,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.2.c,Learning Strategies,LV,Level,3.12,N,N,07/2017,Analyst
+15-1254.00,Web Developers,2.A.2.d,Monitoring,IM,Importance,3.0,N,Not reported,07/2017,Analyst
+15-1254.00,Web Developers,2.A.2.d,Monitoring,LV,Level,3.38,N,N,07/2017,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.a,Reading Comprehension,IM,Importance,3.75,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.a,Reading Comprehension,LV,Level,3.75,N,N,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.b,Active Listening,IM,Importance,3.38,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.b,Active Listening,LV,Level,3.5,N,N,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.c,Writing,IM,Importance,3.12,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.c,Writing,LV,Level,3.5,N,N,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.d,Speaking,IM,Importance,3.12,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.d,Speaking,LV,Level,3.38,N,N,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.e,Mathematics,IM,Importance,2.38,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.e,Mathematics,LV,Level,2.5,N,N,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.f,Science,IM,Importance,1.88,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.1.f,Science,LV,Level,1.0,Y,N,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.2.a,Critical Thinking,IM,Importance,3.5,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.2.a,Critical Thinking,LV,Level,3.5,N,N,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.2.b,Active Learning,IM,Importance,3.38,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.2.b,Active Learning,LV,Level,3.38,N,N,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.2.c,Learning Strategies,IM,Importance,2.62,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.2.c,Learning Strategies,LV,Level,2.5,N,N,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.2.d,Monitoring,IM,Importance,3.12,N,Not reported,08/2026,Analyst
+15-1255.00,Web and Digital Interface Designers,2.A.2.d,Monitoring,LV,Level,3.38,N,N,08/2026,Analyst
+15-1255.01,Video Game Designers,2.A.1.a,Reading Comprehension,IM,Importance,3.75,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.a,Reading Comprehension,LV,Level,4.0,N,N,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.b,Active Listening,IM,Importance,3.88,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.b,Active Listening,LV,Level,3.88,N,N,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.c,Writing,IM,Importance,3.25,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.c,Writing,LV,Level,3.88,N,N,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.d,Speaking,IM,Importance,3.12,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.d,Speaking,LV,Level,3.88,N,N,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.e,Mathematics,IM,Importance,2.88,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.e,Mathematics,LV,Level,3.12,N,N,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.f,Science,IM,Importance,1.38,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.1.f,Science,LV,Level,0.5,N,N,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.2.a,Critical Thinking,IM,Importance,3.75,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.2.a,Critical Thinking,LV,Level,3.88,N,N,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.2.b,Active Learning,IM,Importance,3.5,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.2.b,Active Learning,LV,Level,3.62,N,N,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.2.c,Learning Strategies,IM,Importance,2.88,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.2.d,Monitoring,IM,Importance,3.12,N,Not reported,08/2022,Analyst
+15-1255.01,Video Game Designers,2.A.2.d,Monitoring,LV,Level,3.62,N,N,08/2022,Analyst
+15-1299.01,Web Administrators,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.a,Reading Comprehension,LV,Level,4.12,N,N,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.b,Active Listening,IM,Importance,3.75,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.b,Active Listening,LV,Level,3.88,N,N,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.c,Writing,IM,Importance,3.25,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.c,Writing,LV,Level,3.38,N,N,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.d,Speaking,IM,Importance,3.25,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.d,Speaking,LV,Level,3.5,N,N,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.e,Mathematics,IM,Importance,2.12,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.e,Mathematics,LV,Level,2.12,N,N,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.f,Science,IM,Importance,2.12,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.1.f,Science,LV,Level,2.38,N,N,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.2.a,Critical Thinking,LV,Level,4.12,N,N,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.2.b,Active Learning,IM,Importance,3.12,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.2.b,Active Learning,LV,Level,3.75,N,N,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.2.d,Monitoring,IM,Importance,3.38,N,Not reported,08/2018,Analyst
+15-1299.01,Web Administrators,2.A.2.d,Monitoring,LV,Level,3.5,N,N,08/2018,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.a,Reading Comprehension,LV,Level,4.0,N,N,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.b,Active Listening,IM,Importance,3.5,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.b,Active Listening,LV,Level,3.5,N,N,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.c,Writing,IM,Importance,3.38,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.c,Writing,LV,Level,3.38,N,N,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.d,Speaking,IM,Importance,3.38,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.d,Speaking,LV,Level,3.25,N,N,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.e,Mathematics,IM,Importance,2.62,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.e,Mathematics,LV,Level,3.0,N,N,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.f,Science,IM,Importance,2.38,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.1.f,Science,LV,Level,2.0,Y,N,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.2.a,Critical Thinking,IM,Importance,3.62,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.2.a,Critical Thinking,LV,Level,4.0,N,N,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.2.b,Active Learning,IM,Importance,3.12,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.2.b,Active Learning,LV,Level,3.5,N,N,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.2.c,Learning Strategies,IM,Importance,2.62,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.2.c,Learning Strategies,LV,Level,3.12,N,N,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.2.d,Monitoring,IM,Importance,3.38,N,Not reported,08/2026,Analyst
+15-1299.02,Geographic Information Systems Technologists and Technicians,2.A.2.d,Monitoring,LV,Level,3.62,N,N,08/2026,Analyst
+15-1299.03,Document Management Specialists,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.a,Reading Comprehension,LV,Level,3.88,N,N,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.b,Active Listening,IM,Importance,3.75,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.b,Active Listening,LV,Level,3.88,N,N,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.c,Writing,IM,Importance,3.75,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.c,Writing,LV,Level,3.88,N,N,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.d,Speaking,IM,Importance,3.12,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.d,Speaking,LV,Level,3.25,N,N,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.e,Mathematics,IM,Importance,2.25,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.e,Mathematics,LV,Level,2.25,N,N,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.f,Science,IM,Importance,1.25,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.1.f,Science,LV,Level,0.5,N,Y,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.2.a,Critical Thinking,IM,Importance,3.75,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.2.a,Critical Thinking,LV,Level,3.75,N,N,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.2.b,Active Learning,IM,Importance,3.25,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.2.b,Active Learning,LV,Level,3.25,N,N,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.2.d,Monitoring,IM,Importance,3.62,N,Not reported,08/2021,Analyst
+15-1299.03,Document Management Specialists,2.A.2.d,Monitoring,LV,Level,3.12,N,N,08/2021,Analyst
+15-1299.04,Penetration Testers,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.a,Reading Comprehension,LV,Level,4.5,N,N,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.b,Active Listening,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.c,Writing,IM,Importance,4.0,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.c,Writing,LV,Level,4.12,N,N,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.d,Speaking,IM,Importance,3.38,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.d,Speaking,LV,Level,3.88,N,N,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.e,Mathematics,IM,Importance,2.5,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.e,Mathematics,LV,Level,2.75,N,N,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.f,Science,IM,Importance,1.5,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.1.f,Science,LV,Level,0.88,Y,N,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.2.a,Critical Thinking,IM,Importance,4.38,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.2.a,Critical Thinking,LV,Level,4.38,N,N,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.2.b,Active Learning,IM,Importance,3.62,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.2.b,Active Learning,LV,Level,4.12,N,N,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.2.c,Learning Strategies,IM,Importance,2.88,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.2.c,Learning Strategies,LV,Level,3.38,N,N,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.2.d,Monitoring,IM,Importance,3.5,N,Not reported,08/2026,Analyst
+15-1299.04,Penetration Testers,2.A.2.d,Monitoring,LV,Level,3.88,N,N,08/2026,Analyst
+15-1299.05,Information Security Engineers,2.A.1.a,Reading Comprehension,IM,Importance,4.12,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.a,Reading Comprehension,LV,Level,4.38,N,N,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.b,Active Listening,IM,Importance,3.88,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.b,Active Listening,LV,Level,4.12,N,N,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.c,Writing,IM,Importance,3.62,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.c,Writing,LV,Level,4.12,N,N,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.d,Speaking,IM,Importance,3.5,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.d,Speaking,LV,Level,4.12,N,N,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.e,Mathematics,IM,Importance,2.38,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.e,Mathematics,LV,Level,2.62,N,N,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.f,Science,IM,Importance,1.75,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.1.f,Science,LV,Level,1.75,Y,N,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.2.a,Critical Thinking,LV,Level,4.12,N,N,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.2.b,Active Learning,IM,Importance,3.25,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.2.b,Active Learning,LV,Level,3.62,N,N,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.2.c,Learning Strategies,IM,Importance,2.88,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.2.c,Learning Strategies,LV,Level,3.12,N,N,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.2.d,Monitoring,IM,Importance,3.62,N,Not reported,08/2025,Analyst
+15-1299.05,Information Security Engineers,2.A.2.d,Monitoring,LV,Level,3.88,N,N,08/2025,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.a,Reading Comprehension,IM,Importance,3.75,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.a,Reading Comprehension,LV,Level,3.75,N,N,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.b,Active Listening,IM,Importance,3.5,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.b,Active Listening,LV,Level,3.5,N,N,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.c,Writing,IM,Importance,3.5,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.c,Writing,LV,Level,3.88,N,N,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.d,Speaking,IM,Importance,3.5,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.d,Speaking,LV,Level,3.75,N,N,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.e,Mathematics,IM,Importance,2.5,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.e,Mathematics,LV,Level,2.75,N,N,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.f,Science,IM,Importance,1.62,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.1.f,Science,LV,Level,1.12,Y,N,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.2.a,Critical Thinking,IM,Importance,3.25,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.2.a,Critical Thinking,LV,Level,3.38,N,N,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.2.b,Active Learning,IM,Importance,3.38,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.2.b,Active Learning,LV,Level,3.25,N,N,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.2.c,Learning Strategies,IM,Importance,2.88,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.2.d,Monitoring,IM,Importance,3.25,N,Not reported,08/2026,Analyst
+15-1299.06,Digital Forensics Analysts,2.A.2.d,Monitoring,LV,Level,3.62,N,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.a,Reading Comprehension,LV,Level,4.12,N,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.b,Active Listening,IM,Importance,3.75,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.b,Active Listening,LV,Level,3.75,N,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.c,Writing,IM,Importance,3.25,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.c,Writing,LV,Level,3.75,N,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.d,Speaking,IM,Importance,3.25,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.d,Speaking,LV,Level,3.62,N,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.e,Mathematics,IM,Importance,3.12,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.e,Mathematics,LV,Level,3.38,N,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.f,Science,IM,Importance,2.38,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.1.f,Science,LV,Level,2.25,Y,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.2.a,Critical Thinking,IM,Importance,3.75,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.2.a,Critical Thinking,LV,Level,4.0,N,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.2.b,Active Learning,IM,Importance,3.5,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.2.b,Active Learning,LV,Level,3.62,N,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.2.c,Learning Strategies,IM,Importance,2.62,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.2.d,Monitoring,IM,Importance,3.12,N,Not reported,08/2026,Analyst
+15-1299.07,Blockchain Engineers,2.A.2.d,Monitoring,LV,Level,3.38,N,N,08/2026,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.a,Reading Comprehension,LV,Level,4.0,N,N,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.b,Active Listening,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.c,Writing,IM,Importance,3.88,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.c,Writing,LV,Level,4.0,N,N,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.d,Speaking,IM,Importance,3.88,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.d,Speaking,LV,Level,4.0,N,N,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.e,Mathematics,IM,Importance,3.0,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.e,Mathematics,LV,Level,3.12,N,N,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.f,Science,IM,Importance,3.0,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.1.f,Science,LV,Level,3.12,N,N,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.2.a,Critical Thinking,LV,Level,4.0,N,N,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.2.b,Active Learning,IM,Importance,3.62,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.2.b,Active Learning,LV,Level,4.12,N,N,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.2.c,Learning Strategies,LV,Level,3.12,N,N,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.2.d,Monitoring,IM,Importance,3.5,N,Not reported,08/2024,Analyst
+15-1299.08,Computer Systems Engineers/Architects,2.A.2.d,Monitoring,LV,Level,3.88,N,N,08/2024,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.a,Reading Comprehension,LV,Level,4.0,N,N,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.b,Active Listening,IM,Importance,4.0,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.c,Writing,IM,Importance,4.0,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.c,Writing,LV,Level,4.0,N,N,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.d,Speaking,IM,Importance,3.88,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.d,Speaking,LV,Level,4.0,N,N,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.e,Mathematics,IM,Importance,2.88,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.e,Mathematics,LV,Level,3.12,N,N,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.f,Science,IM,Importance,2.12,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.1.f,Science,LV,Level,1.5,N,N,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.2.a,Critical Thinking,IM,Importance,4.12,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.2.a,Critical Thinking,LV,Level,4.25,N,N,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.2.b,Active Learning,IM,Importance,3.38,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.2.b,Active Learning,LV,Level,3.88,N,N,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.2.c,Learning Strategies,LV,Level,3.25,N,N,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.2.d,Monitoring,IM,Importance,3.62,N,Not reported,08/2019,Analyst
+15-1299.09,Information Technology Project Managers,2.A.2.d,Monitoring,LV,Level,4.5,N,N,08/2019,Analyst
+15-2011.00,Actuaries,2.A.1.a,Reading Comprehension,IM,Importance,4.12,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.a,Reading Comprehension,LV,Level,4.88,N,N,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.b,Active Listening,IM,Importance,4.0,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.b,Active Listening,LV,Level,4.12,N,N,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.c,Writing,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.c,Writing,LV,Level,4.0,N,N,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.d,Speaking,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.d,Speaking,LV,Level,4.25,N,N,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.e,Mathematics,IM,Importance,4.38,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.e,Mathematics,LV,Level,5.0,N,N,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.f,Science,IM,Importance,1.88,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.1.f,Science,LV,Level,1.75,N,N,08/2026,Analyst
+15-2011.00,Actuaries,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.2.a,Critical Thinking,LV,Level,4.88,N,N,08/2026,Analyst
+15-2011.00,Actuaries,2.A.2.b,Active Learning,IM,Importance,3.38,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.2.b,Active Learning,LV,Level,3.88,N,N,08/2026,Analyst
+15-2011.00,Actuaries,2.A.2.c,Learning Strategies,IM,Importance,2.75,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2026,Analyst
+15-2011.00,Actuaries,2.A.2.d,Monitoring,IM,Importance,3.0,N,Not reported,08/2026,Analyst
+15-2011.00,Actuaries,2.A.2.d,Monitoring,LV,Level,3.5,N,N,08/2026,Analyst
+15-2021.00,Mathematicians,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.a,Reading Comprehension,LV,Level,5.0,N,N,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.b,Active Listening,IM,Importance,3.38,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.c,Writing,IM,Importance,3.62,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.c,Writing,LV,Level,4.62,N,N,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.d,Speaking,IM,Importance,3.25,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.d,Speaking,LV,Level,4.0,N,N,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.e,Mathematics,IM,Importance,5.0,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.e,Mathematics,LV,Level,6.0,N,N,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.f,Science,IM,Importance,3.62,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.1.f,Science,LV,Level,4.5,N,N,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.2.a,Critical Thinking,IM,Importance,4.12,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.2.a,Critical Thinking,LV,Level,5.0,N,N,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.2.b,Active Learning,IM,Importance,4.0,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.2.b,Active Learning,LV,Level,5.12,N,N,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.2.c,Learning Strategies,IM,Importance,3.25,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.2.c,Learning Strategies,LV,Level,3.88,N,N,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.2.d,Monitoring,IM,Importance,3.0,N,Not reported,08/2025,Analyst
+15-2021.00,Mathematicians,2.A.2.d,Monitoring,LV,Level,3.0,N,N,08/2025,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.a,Reading Comprehension,LV,Level,4.25,N,N,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.b,Active Listening,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.c,Writing,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.c,Writing,LV,Level,4.0,N,N,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.d,Speaking,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.d,Speaking,LV,Level,4.0,N,N,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.e,Mathematics,IM,Importance,4.5,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.e,Mathematics,LV,Level,4.88,N,N,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.f,Science,IM,Importance,3.25,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.1.f,Science,LV,Level,3.25,N,N,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.2.a,Critical Thinking,LV,Level,4.12,N,N,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.2.b,Active Learning,IM,Importance,3.88,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.2.b,Active Learning,LV,Level,4.12,N,N,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.2.d,Monitoring,IM,Importance,2.88,N,Not reported,08/2024,Analyst
+15-2031.00,Operations Research Analysts,2.A.2.d,Monitoring,LV,Level,3.12,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.a,Reading Comprehension,LV,Level,4.88,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.b,Active Listening,IM,Importance,3.88,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.c,Writing,IM,Importance,3.75,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.c,Writing,LV,Level,4.25,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.d,Speaking,IM,Importance,3.88,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.d,Speaking,LV,Level,4.25,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.e,Mathematics,IM,Importance,4.88,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.e,Mathematics,LV,Level,5.38,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.f,Science,IM,Importance,3.5,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.1.f,Science,LV,Level,3.88,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.2.a,Critical Thinking,LV,Level,4.5,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.2.b,Active Learning,IM,Importance,3.75,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.2.b,Active Learning,LV,Level,3.88,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.2.c,Learning Strategies,IM,Importance,3.12,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2024,Analyst
+15-2041.00,Statisticians,2.A.2.d,Monitoring,IM,Importance,3.0,N,Not reported,08/2024,Analyst
+15-2041.00,Statisticians,2.A.2.d,Monitoring,LV,Level,3.0,N,N,08/2024,Analyst
+15-2041.01,Biostatisticians,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.a,Reading Comprehension,LV,Level,5.12,N,N,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.b,Active Listening,IM,Importance,3.88,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.b,Active Listening,LV,Level,4.25,N,N,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.c,Writing,IM,Importance,3.88,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.c,Writing,LV,Level,4.88,N,N,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.d,Speaking,IM,Importance,4.0,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.d,Speaking,LV,Level,4.5,N,N,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.e,Mathematics,IM,Importance,4.62,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.e,Mathematics,LV,Level,5.12,N,N,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.f,Science,IM,Importance,4.0,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.1.f,Science,LV,Level,4.62,N,N,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.2.a,Critical Thinking,LV,Level,4.88,N,N,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.2.b,Active Learning,IM,Importance,4.0,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.2.b,Active Learning,LV,Level,4.88,N,N,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.2.c,Learning Strategies,IM,Importance,3.38,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.2.c,Learning Strategies,LV,Level,3.88,N,N,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.2.d,Monitoring,IM,Importance,3.0,N,Not reported,08/2021,Analyst
+15-2041.01,Biostatisticians,2.A.2.d,Monitoring,LV,Level,3.62,N,N,08/2021,Analyst
+15-2051.00,Data Scientists,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.a,Reading Comprehension,LV,Level,4.62,N,N,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.b,Active Listening,IM,Importance,3.5,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.b,Active Listening,LV,Level,3.75,N,N,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.c,Writing,IM,Importance,3.5,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.c,Writing,LV,Level,4.12,N,N,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.d,Speaking,IM,Importance,3.62,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.d,Speaking,LV,Level,3.75,N,N,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.e,Mathematics,IM,Importance,4.38,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.e,Mathematics,LV,Level,5.0,N,N,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.f,Science,IM,Importance,2.5,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.1.f,Science,LV,Level,2.12,Y,N,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.2.a,Critical Thinking,IM,Importance,4.25,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.2.a,Critical Thinking,LV,Level,4.62,N,N,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.2.b,Active Learning,IM,Importance,3.62,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.2.b,Active Learning,LV,Level,4.38,N,N,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.2.c,Learning Strategies,IM,Importance,2.75,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.2.d,Monitoring,IM,Importance,3.25,N,Not reported,08/2026,Analyst
+15-2051.00,Data Scientists,2.A.2.d,Monitoring,LV,Level,3.62,N,N,08/2026,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.a,Reading Comprehension,IM,Importance,4.0,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.a,Reading Comprehension,LV,Level,4.25,N,N,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.b,Active Listening,IM,Importance,3.88,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.b,Active Listening,LV,Level,4.0,N,N,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.c,Writing,IM,Importance,3.75,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.c,Writing,LV,Level,4.0,N,N,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.d,Speaking,IM,Importance,3.88,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.d,Speaking,LV,Level,4.0,N,N,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.e,Mathematics,IM,Importance,3.5,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.e,Mathematics,LV,Level,3.88,N,N,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.f,Science,IM,Importance,1.62,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.1.f,Science,LV,Level,0.75,N,N,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.2.a,Critical Thinking,IM,Importance,3.88,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.2.a,Critical Thinking,LV,Level,4.25,N,N,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.2.b,Active Learning,IM,Importance,3.88,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.2.b,Active Learning,LV,Level,4.12,N,N,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.2.c,Learning Strategies,IM,Importance,3.0,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.2.c,Learning Strategies,LV,Level,3.0,N,N,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.2.d,Monitoring,IM,Importance,3.12,N,Not reported,08/2024,Analyst
+15-2051.01,Business Intelligence Analysts,2.A.2.d,Monitoring,LV,Level,3.25,N,N,08/2024,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.a,Reading Comprehension,IM,Importance,3.88,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.a,Reading Comprehension,LV,Level,4.25,N,N,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.b,Active Listening,IM,Importance,3.88,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.b,Active Listening,LV,Level,3.88,N,N,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.c,Writing,IM,Importance,3.75,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.c,Writing,LV,Level,4.0,N,N,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.d,Speaking,IM,Importance,3.88,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.d,Speaking,LV,Level,4.0,N,N,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.e,Mathematics,IM,Importance,3.5,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.e,Mathematics,LV,Level,3.88,N,N,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.f,Science,IM,Importance,2.38,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.1.f,Science,LV,Level,2.25,N,N,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.2.a,Critical Thinking,IM,Importance,4.0,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.2.a,Critical Thinking,LV,Level,4.25,N,N,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.2.b,Active Learning,IM,Importance,3.62,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.2.b,Active Learning,LV,Level,4.0,N,N,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.2.c,Learning Strategies,IM,Importance,2.88,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.2.c,Learning Strategies,LV,Level,3.25,N,N,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.2.d,Monitoring,IM,Importance,3.62,N,Not reported,07/2016,Analyst
+15-2051.02,Clinical Data Managers,2.A.2.d,Monitoring,LV,Level,4.12,N,N,07/2016,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.a,Reading Comprehension,IM,Importance,3.75,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.a,Reading Comprehension,LV,Level,4.25,N,N,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.b,Active Listening,IM,Importance,3.5,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.b,Active Listening,LV,Level,3.62,N,N,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.c,Writing,IM,Importance,3.5,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.c,Writing,LV,Level,3.75,N,N,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.d,Speaking,IM,Importance,3.38,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.d,Speaking,LV,Level,3.62,N,N,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.e,Mathematics,IM,Importance,3.38,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.e,Mathematics,LV,Level,3.88,N,N,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.f,Science,IM,Importance,3.12,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.1.f,Science,LV,Level,3.38,N,N,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.2.a,Critical Thinking,IM,Importance,3.5,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.2.a,Critical Thinking,LV,Level,3.75,N,N,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.2.b,Active Learning,IM,Importance,3.5,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.2.b,Active Learning,LV,Level,3.88,N,N,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.2.c,Learning Strategies,IM,Importance,2.75,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.2.c,Learning Strategies,LV,Level,2.88,N,N,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.2.d,Monitoring,IM,Importance,3.25,N,Not reported,07/2014,Analyst
+15-2099.01,Bioinformatics Technicians,2.A.2.d,Monitoring,LV,Level,3.5,N,N,07/2014,Analyst
