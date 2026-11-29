@@ -2,7 +2,7 @@
 
 An interactive Streamlit dashboard exploring how exposed 38 IT occupations and 358 underlying skills are to AI—combining real-world AI usage data, skill resilience ratings, and U.S. labor market metrics.
 
-🔗 **Live Dashboard:** [Open in Streamlit](<your-streamlit-link>)
+🔗 **Live Dashboard:** [Open in Streamlit](<https://ai-job-resilience.streamlit.app/>)
 
 ---
 
